@@ -1,1 +1,0 @@
-# sadgyyy-arsi
